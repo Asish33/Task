@@ -6,7 +6,7 @@ export const carCreateLimiter = rateLimit({
   max: 5,
   handler: (req, res) => {
     console.log("Rate limit exceeded");
-    res.status(429).json({ message: "Too many requests" });
+    res.status(429).json({ message: "Too many request" });
   },
   keyGenerator: (req: Request) => {
     return ipKeyGenerator(req.ip ?? ""); 
