@@ -26,4 +26,4 @@ const BookingSchema: Schema = new Schema({
 
 export const CarModel = model("Car", carSchema);
 export const userModel = model("user",UserSchema);
-export const BookingModel = model("Booking",BookingSchema);
+export const BookingModel = model("Booking", BookingSchema);
